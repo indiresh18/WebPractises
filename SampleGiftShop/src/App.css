@@ -1,0 +1,49 @@
+
+body{
+  background-color:#f1c89a ;
+}
+.title{
+  text-align:center;
+  color:rgba(188, 0, 0, 0.707);
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+
+}
+.items{
+  width:200px;
+  background-color:rgb(253, 253, 168);
+  margin-left:30px;
+  height:250px;
+  border:2px solid rgb(129, 104, 104);
+  border-radius:10px;
+  display:inline-block;
+  margin-top:20px;
+  text-align:center;
+  padding:10px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.items img{
+  width:200px;
+  height:150px;
+  border-radius:10px;
+}
+.wishlist{
+  width:200px;
+  background-color:rgb(78, 236, 228);
+  margin-left:30px;
+  height:auto;
+  border:2px solid rgb(171, 56, 56);
+  
+  margin-top:20px;
+  text-align:center;
+  padding:10px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.wishlist-item{
+  height: auto;
+  width:auto;
+  padding:20px;
+}
+.wishlist-item img{
+  height: 100px;
+  width:100px;
+}
