@@ -1,0 +1,49 @@
+body {
+    background-color: blueviolet;
+}
+
+#box {
+    margin-top: 30px;
+    border: 2px solid black;
+    border-radius: 2px;
+    background-color: aliceblue;
+
+    width: 100%;
+    max-width: 540px;
+}
+
+#tag {
+    color: blue;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#input {
+    width: 400px;
+    flex: 1;
+    border: 3px solid black;
+    border-radius: 8px;
+    background: black;
+    padding : 10px;
+    font-weight : 200;
+}
+.btn {
+    width: 100px;
+    height: 30px;
+
+    border: 2px solid brown;
+    border-radius: 8px;
+
+    background-color: orange;
+    color: white;
+
+    cursor: pointer;
+}
+#taskbox div{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    background-color: aliceblue;
+    text-align: left;
+}

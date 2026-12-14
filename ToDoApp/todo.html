@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>
+            TO-DO LIST 
+        </title>
+        <link rel="icon" href="todo.png">
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+    <body>
+        
+            <center>
+                <div id="box">
+                     <h2 id="tag">TO DO LIST APPLICATION <img src="todo.png" height="30px" width="30px"></h2>
+                     <input type="text" id="textid"  placeholder="ENTER THE NEXT TASK ">
+                     <button class="btn" onclick="addnew()">add</button>
+
+                    <div id="taskbox" >
+
+                    </div> 
+                </div>
+                
+            </center>
+        
+    </body>
+    <script>
+           
+let user_inp = document.getElementById("textid");
+
+user_inp.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        addnew();
+    }
+});
+
+function addnew() {
+
+    if (user_inp.value=== "") {
+        alert("Enter a task");
+        return;
+    }
+
+    let newtask = document.createElement("div");
+
+    newtask.textContent = user_inp.value;
+
+    newtask.addEventListener("click", function() {
+        newtask.remove();
+    });
+
+    let tasklist = document.getElementById("taskbox");
+
+    tasklist.append(newtask);
+
+    user_inp.value = "";
+}
+
+
+    </script>
+</html>

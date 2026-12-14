@@ -1,0 +1,65 @@
+
+body {
+    background-color: aliceblue;
+}
+
+#outer {
+    background-color: blueviolet;
+    border: 5px solid rosybrown;
+    height: 600px;
+    width: 700px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#total {
+    background-color: beige;
+    border: 4px solid black;
+    border-radius: 20px;
+    height: 120px;
+    margin: 20px;
+}
+
+#inputbox {
+    margin: 20px;
+}
+
+#amount {
+    height: 40px;
+    width: 250px;
+    border-radius: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+
+#buttons {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+
+button {
+    height: 45px;
+    width: 130px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#details {
+    background-color: beige;
+    border: 4px solid black;
+    border-radius: 30px;
+    height: 160px;
+    margin: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.detailbox {
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 130px;
+    text-align: center;
+}
