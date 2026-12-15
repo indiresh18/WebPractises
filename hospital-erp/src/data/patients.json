@@ -1,0 +1,47 @@
+[
+  {
+    "id": "PAT001",
+    "name": "Arun Kumar",
+    "age": 32,
+    "gender": "Male",
+    "phone": "9876543210",
+    "bloodGroup": "O+",
+    "status": "Active"
+  },
+  {
+    "id": "PAT002",
+    "name": "Priya Sharma",
+    "age": 27,
+    "gender": "Female",
+    "phone": "9876543211",
+    "bloodGroup": "B+",
+    "status": "Active"
+  },
+  {
+    "id": "PAT003",
+    "name": "Karthik Raj",
+    "age": 45,
+    "gender": "Male",
+    "phone": "9876543212",
+    "bloodGroup": "A+",
+    "status": "Inactive"
+  },
+  {
+    "id": "PAT004",
+    "name": "Divya S",
+    "age": 36,
+    "gender": "Female",
+    "phone": "9876543213",
+    "bloodGroup": "AB+",
+    "status": "Active"
+  },
+  {
+    "id": "PAT005",
+    "name": "Rahul Kumar",
+    "age": 51,
+    "gender": "Male",
+    "phone": "9876543214",
+    "bloodGroup": "O-",
+    "status": "Active"
+  }
+]

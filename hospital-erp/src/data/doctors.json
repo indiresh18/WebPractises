@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DOC001",
+    "name": "Dr. Rajesh Kumar",
+    "department": "Cardiology",
+    "specialization": "Cardiologist",
+    "phone": "9876500001",
+    "experience": 12,
+    "status": "Available"
+  },
+  {
+    "id": "DOC002",
+    "name": "Dr. Meena Devi",
+    "department": "Neurology",
+    "specialization": "Neurologist",
+    "phone": "9876500002",
+    "experience": 9,
+    "status": "Available"
+  },
+  {
+    "id": "DOC003",
+    "name": "Dr. Kumar",
+    "department": "Orthopedics",
+    "specialization": "Orthopedic Surgeon",
+    "phone": "9876500003",
+    "experience": 15,
+    "status": "On Leave"
+  },
+  {
+    "id": "DOC004",
+    "name": "Dr. Priya",
+    "department": "Dermatology",
+    "specialization": "Dermatologist",
+    "phone": "9876500004",
+    "experience": 7,
+    "status": "Available"
+  }
+]

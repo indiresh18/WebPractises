@@ -1,0 +1,38 @@
+[
+  {
+    "id": "APT001",
+    "patient": "Arun Kumar",
+    "doctor": "Dr. Rajesh Kumar",
+    "department": "Cardiology",
+    "date": "2026-12-15",
+    "time": "09:30",
+    "status": "Confirmed"
+  },
+  {
+    "id": "APT002",
+    "patient": "Priya Sharma",
+    "doctor": "Dr. Meena Devi",
+    "department": "Neurology",
+    "date": "2026-12-15",
+    "time": "10:30",
+    "status": "Pending"
+  },
+  {
+    "id": "APT003",
+    "patient": "Karthik Raj",
+    "doctor": "Dr. Kumar",
+    "department": "Orthopedics",
+    "date": "2026-12-16",
+    "time": "11:00",
+    "status": "Completed"
+  },
+  {
+    "id": "APT004",
+    "patient": "Divya S",
+    "doctor": "Dr. Priya",
+    "department": "Dermatology",
+    "date": "2026-12-16",
+    "time": "12:00",
+    "status": "Confirmed"
+  }
+]
